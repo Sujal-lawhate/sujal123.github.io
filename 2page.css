@@ -37,6 +37,17 @@ body {
 .reel video {
   width: 100%;
   border-radius: 10px;
+  background: #111;
+  display: block;
+}
+
+/* Agar video load na ho toh placeholder dikhega */
+.reel video::before {
+  content: "Video not available";
+  display: block;
+  text-align: center;
+  padding: 40px;
+  color: #555;
 }
 
 .footer {
